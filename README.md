@@ -14,3 +14,5 @@ This tool is a retro-styled web calculator made to perform basic arithmetic, inc
 - ⚡ Fast
 - ♿ Accesible
 - ✅ Accurate
+
+## Features
