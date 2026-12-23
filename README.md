@@ -1,4 +1,4 @@
-
+![Basic Calculator](https://shieldcn.dev/header/transparent.svg?title=Basic+Calculator&subtitle=A+pixel-style+basic+web+calculator+for+quick+arithmetic.&logo=lu%3ACalculator&logoColor=bed6fd&mode=light&image=https%3A%2F%2Fstatic.vecteezy.com%2Fsystem%2Fresources%2Fthumbnails%2F072%2F611%2F585%2Fsmall%2Fa-white-background-with-a-light-source-free-photo.jpg)
 
 # Basic Calculator
 ### Built With
