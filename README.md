@@ -8,11 +8,11 @@
 
 ## Overview
 
-This tool is a retro-styled web calculator made to perform basic arithmetic, including addition, subtraction, multiplication, division, and calculate percentages
+This tool is a retro-styled web calculator made to perform basic arithmetic, including addition, subtraction, multiplication, division, and calculate percentages.
 
 ## This Calculator is:
 - ⚡ Fast
-- ♿ Accesible
+- ♿ Accessible
 - ✅ Accurate
 
 ## Features
@@ -28,10 +28,9 @@ I had a really hard time fixing the CSS, because there was a really weird bug th
 ## Project Structure
 Basic Pixel-Styled Calculator
 
-|-- index.html
-
-|-- style.css
-
-|-- script.js
-
-|-- README.md
+```text
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
