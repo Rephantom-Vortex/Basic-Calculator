@@ -34,3 +34,7 @@ Basic Pixel-Styled Calculator
 ├── script.js
 └── README.md
 ```
+
+
+## Example Video:
+[Screen recording 2026-12-23 16.41.10.webm](https://github.com/user-attachments/assets/edd32e7e-b35a-4962-87f1-afb911e6753b)
