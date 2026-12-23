@@ -16,3 +16,22 @@ This tool is a retro-styled web calculator made to perform basic arithmetic, inc
 - ✅ Accurate
 
 ## Features
+- Standard Arithmetic Operations: addition, subtraction, multiplication, division, decimal points, and digits 0-9
+- Basic Calculator Functions: AC for clear, +/- for negating or making a number positive, and % for calculating percentages
+- Result Display: the display uses a read-only input, so users won't actually type and provide a form of output
+- Pixel-Art Design: style for retro pixel aesthetic 
+- Responsive Design: accurately adjusts based on screen size.
+
+## What Was Hard 💔
+I had a really hard time fixing the CSS, because there was a really weird bug that wouldn't place the grid buttons in the right spot. More importantly, I had no idea how to effectively use JavaScript for a calculator, so I experimented a LOT.
+
+## Project Structure
+Basic Pixel-Styled Calculator
+
+|-- index.html
+
+|-- style.css
+
+|-- script.js
+
+|-- README.md
