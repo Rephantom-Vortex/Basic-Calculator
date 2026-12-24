@@ -27,14 +27,15 @@ I had a really hard time fixing the CSS, because there was a really weird bug th
 
 ## Project Structure
 Basic Pixel-Styled Calculator
+|------- index.html
+|------- style.css
+|------- script.js
+|------- README.md
 
-```text
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-```
+## AI Decleartion
+No AI was used at all, neither for the project, nor this README.
 
+### This project can be Accesible at: https://studio.code.org/projects/weblab2/3ea86a90-fa15-44d6-9777-796b0545df92 
 
 ## Example Video:
 [Screen recording 2026-12-23 16.41.10.webm](https://github.com/user-attachments/assets/edd32e7e-b35a-4962-87f1-afb911e6753b)
