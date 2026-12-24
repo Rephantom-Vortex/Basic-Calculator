@@ -27,10 +27,12 @@ I had a really hard time fixing the CSS, because there was a really weird bug th
 
 ## Project Structure
 Basic Pixel-Styled Calculator
+``` text
 |------- index.html
 |------- style.css
 |------- script.js
 |------- README.md
+```
 
 ## AI Decleartion
 No AI was used at all, neither for the project, nor this README.
